@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Saffron - Personal Finance",
+    "slug": "saffron",
+    "scheme": "saffron",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "name": "Saffron - Personal Finance"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}

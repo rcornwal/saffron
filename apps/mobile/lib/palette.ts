@@ -1,0 +1,48 @@
+// Shared identity colors for funds, categories, charts, icons and future editors.
+// Solid shades keep white labels/checkmarks readable in either appearance.
+export const solidToneColors = {
+  purple: '#7c3aed',
+  violet: '#9636bb',
+  indigo: '#4f46c6',
+  blue: '#2769b4',
+  sky: '#0878ab',
+  cyan: '#087b91',
+  teal: '#117b83',
+  emerald: '#0d7c5d',
+  green: '#167351',
+  lime: '#52751a',
+  yellow: '#8a6500',
+  amber: '#96620c',
+  orange: '#a35319',
+  coral: '#bc4536',
+  red: '#c13244',
+  rose: '#b03c72',
+  pink: '#b32a90',
+  brown: '#795548',
+  slate: '#526277',
+  gray: '#696973',
+} as const;
+export type ColorName = keyof typeof solidToneColors;
+export const COLOR_NAMES: readonly ColorName[] = Object.keys(solidToneColors) as ColorName[];
+export const darkToneColors: Record<ColorName, string> = {
+  purple: '#bd9bff',
+  violet: '#d3a0f2',
+  indigo: '#aaa5ff',
+  blue: '#85b9f4',
+  sky: '#7cc8f1',
+  cyan: '#73d3e8',
+  teal: '#6bd1d5',
+  emerald: '#58cda0',
+  green: '#6ad9b0',
+  lime: '#b3d67c',
+  yellow: '#e7ce70',
+  amber: '#ebc07c',
+  orange: '#efb375',
+  coral: '#f29c8d',
+  red: '#f292a0',
+  rose: '#efa2c4',
+  pink: '#ec9bdb',
+  brown: '#c5aa99',
+  slate: '#a0b3cc',
+  gray: '#a3a3ad',
+};

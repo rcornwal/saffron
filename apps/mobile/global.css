@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 14% 97%;
+    --foreground: 0 0% 9%;
+    --primary: 262.12 83.33% 57.84%;
+    --action: 262.12 83.33% 57.84%;
+    --action-foreground: 0 0% 100%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 240 4% 43%;
+    --accent: 262 100% 97%;
+    --accent-foreground: 262 60% 35%;
+    --border: 240 6% 88%;
+    --input: 0 0% 86%;
+    --ring: 262.12 83.33% 57.84%;
+    --destructive: 0 70% 42%;
+  }
+}
+
+/* Native-sized, keyboard-accessible range controls on mobile web. */
+.saffron-range {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+}
+.saffron-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    hsl(var(--action)) 0 var(--range-fill),
+    hsl(var(--secondary)) var(--range-fill) 100%
+  );
+}
+.saffron-range::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: -7px;
+  border: 2px solid hsl(var(--card));
+  border-radius: 50%;
+  background: hsl(var(--action));
+}
+.saffron-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: hsl(var(--secondary));
+}
+.saffron-range::-moz-range-progress {
+  height: 6px;
+  border-radius: 999px;
+  background: hsl(var(--action));
+}
+.saffron-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 2px solid hsl(var(--card));
+  border-radius: 50%;
+  background: hsl(var(--action));
+}
+.saffron-range:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+.saffron-range:disabled {
+  opacity: 0.5;
+}
+
+.saffron-field:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}

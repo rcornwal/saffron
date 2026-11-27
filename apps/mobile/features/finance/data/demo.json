@@ -1,0 +1,915 @@
+{
+  "household": {
+    "name": "Morgan household",
+    "members": ["Alex Morgan", "Jamie Morgan"],
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles"
+  },
+  "period": {
+    "month": "2026-11",
+    "today": "2026-11-16",
+    "label": "November 2026"
+  },
+  "cash": {
+    "availableCents": 162000,
+    "reserveCents": 50000
+  },
+  "banks": [
+    {
+      "id": "chase",
+      "name": "Chase"
+    },
+    {
+      "id": "ally",
+      "name": "Ally Bank"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chase-alex-checking",
+      "bankId": "chase",
+      "name": "Everyday checking",
+      "type": "checking",
+      "ownerName": "Alex Morgan",
+      "balanceCents": 102000
+    },
+    {
+      "id": "chase-jamie-checking",
+      "bankId": "chase",
+      "name": "Personal checking",
+      "type": "checking",
+      "ownerName": "Jamie Morgan",
+      "balanceCents": 60000
+    },
+    {
+      "id": "ally-alex-savings",
+      "bankId": "ally",
+      "name": "Online savings",
+      "type": "savings",
+      "ownerName": "Alex Morgan",
+      "balanceCents": 1000000
+    },
+    {
+      "id": "ally-jamie-savings",
+      "bankId": "ally",
+      "name": "Goal savings",
+      "type": "savings",
+      "ownerName": "Jamie Morgan",
+      "balanceCents": 245000
+    }
+  ],
+  "categories": [
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "color": "green",
+      "icon": "basket",
+      "budgetCents": 90000,
+      "kind": "flexible",
+      "parentId": "dining"
+    },
+    {
+      "id": "dining",
+      "name": "Food & drink",
+      "color": "orange",
+      "icon": "coffee",
+      "budgetCents": 45000,
+      "kind": "flexible",
+      "parentId": null
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "color": "blue",
+      "icon": "car",
+      "budgetCents": 25000,
+      "kind": "flexible",
+      "parentId": null
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "color": "purple",
+      "icon": "bag",
+      "budgetCents": 30000,
+      "kind": "flexible",
+      "parentId": null
+    },
+    {
+      "id": "home",
+      "name": "Home & bills",
+      "color": "blue",
+      "icon": "house",
+      "budgetCents": 230000,
+      "kind": "scheduled",
+      "parentId": null
+    },
+    {
+      "id": "debt",
+      "name": "Debt payments",
+      "color": "orange",
+      "icon": "credit-card",
+      "budgetCents": 65000,
+      "kind": "scheduled",
+      "parentId": null
+    },
+    {
+      "id": "savings",
+      "name": "Savings contributions",
+      "color": "purple",
+      "icon": "sprout",
+      "budgetCents": 40000,
+      "kind": "scheduled",
+      "parentId": null
+    },
+    {
+      "id": "uncategorized",
+      "name": "Uncategorized",
+      "color": "gray",
+      "icon": "receipt",
+      "budgetCents": 0,
+      "kind": "flexible",
+      "parentId": null
+    }
+  ],
+  "transactions": [
+    {
+      "id": "rent",
+      "name": "Rent",
+      "date": "2026-11-01",
+      "amountCents": 180000,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "market-1",
+      "name": "Green Market",
+      "date": "2026-11-02",
+      "amountCents": 17436,
+      "categoryId": "groceries",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "transit",
+      "name": "Transit pass",
+      "date": "2026-11-03",
+      "amountCents": 7200,
+      "categoryId": "transport",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "dinner-1",
+      "name": "Sora Kitchen",
+      "date": "2026-11-05",
+      "amountCents": 10900,
+      "categoryId": "dining",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "market-2",
+      "name": "Trader Joe’s",
+      "date": "2026-11-07",
+      "amountCents": 12480,
+      "categoryId": "groceries",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "gas",
+      "name": "Shell",
+      "date": "2026-11-08",
+      "amountCents": 7000,
+      "categoryId": "transport",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "market-3",
+      "name": "Whole Foods",
+      "date": "2026-11-10",
+      "amountCents": 8990,
+      "categoryId": "groceries",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "dinner-2",
+      "name": "Little Bird",
+      "date": "2026-11-11",
+      "amountCents": 9500,
+      "categoryId": "dining",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "home-store",
+      "name": "Muji",
+      "date": "2026-11-13",
+      "amountCents": 19800,
+      "categoryId": "shopping",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Jamie Morgan",
+      "note": ""
+    },
+    {
+      "id": "market-4",
+      "name": "Green Market",
+      "date": "2026-11-14",
+      "amountCents": 14750,
+      "categoryId": "groceries",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "dinner-3",
+      "name": "Sora Kitchen",
+      "date": "2026-11-15",
+      "amountCents": 7600,
+      "categoryId": "dining",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "coffee",
+      "name": "Daylight Coffee",
+      "date": "2026-11-16",
+      "amountCents": 650,
+      "categoryId": "dining",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "market-5",
+      "name": "Green Market",
+      "date": "2026-11-16",
+      "amountCents": 8624,
+      "categoryId": "groceries",
+      "kind": "expense",
+      "status": "pending",
+      "member": "Alex Morgan",
+      "note": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "date": "2026-11-17",
+      "amountCents": 42000,
+      "categoryId": "home",
+      "kind": "expense",
+      "certainty": "confirmed",
+      "billId": "utilities"
+    },
+    {
+      "id": "card-payment",
+      "name": "Everyday card payment",
+      "date": "2026-11-17",
+      "amountCents": 20000,
+      "categoryId": "debt",
+      "kind": "debt-payment",
+      "certainty": "confirmed",
+      "debtId": "everyday"
+    },
+    {
+      "id": "payday",
+      "name": "Alex · Salary",
+      "date": "2026-11-18",
+      "amountCents": 320000,
+      "categoryId": null,
+      "kind": "income",
+      "certainty": "confirmed",
+      "incomeSourceId": "salary",
+      "amountBasis": "fixed"
+    },
+    {
+      "id": "streaming",
+      "name": "Stream subscription",
+      "date": "2026-11-22",
+      "amountCents": 1800,
+      "categoryId": "home",
+      "kind": "expense",
+      "certainty": "confirmed",
+      "billId": "streaming"
+    },
+    {
+      "id": "savings-transfer",
+      "name": "Monthly savings contribution",
+      "date": "2026-11-25",
+      "amountCents": 40000,
+      "categoryId": "savings",
+      "kind": "savings-transfer",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "contract",
+      "name": "Jamie · Design project",
+      "date": "2026-11-27",
+      "amountCents": 85000,
+      "categoryId": null,
+      "kind": "income",
+      "certainty": "uncertain",
+      "incomeSourceId": "design",
+      "amountBasis": "historical"
+    },
+    {
+      "id": "personal-payment",
+      "name": "Personal loan payment",
+      "date": "2026-11-24",
+      "amountCents": 32000,
+      "categoryId": "debt",
+      "kind": "debt-payment",
+      "certainty": "confirmed",
+      "debtId": "personal"
+    },
+    {
+      "id": "bicycle-payment",
+      "name": "Bicycle payment",
+      "date": "2026-11-28",
+      "amountCents": 13000,
+      "categoryId": "debt",
+      "kind": "debt-payment",
+      "certainty": "confirmed",
+      "debtId": "bicycle"
+    }
+  ],
+  "debts": [
+    {
+      "id": "everyday",
+      "name": "Everyday card",
+      "startingCents": 320000,
+      "balanceCents": 248000,
+      "paymentCents": 20000,
+      "apr": 19.9,
+      "priority": 1,
+      "color": "purple",
+      "term": "short",
+      "trackedSince": "2026-01-01",
+      "nextPaymentDate": "2026-11-17"
+    },
+    {
+      "id": "personal",
+      "name": "Personal loan",
+      "startingCents": 1000000,
+      "balanceCents": 680000,
+      "paymentCents": 32000,
+      "apr": 8.9,
+      "priority": 2,
+      "color": "blue",
+      "term": "long",
+      "trackedSince": "2026-01-01",
+      "nextPaymentDate": "2026-11-24"
+    },
+    {
+      "id": "bicycle",
+      "name": "Bicycle",
+      "startingCents": 156000,
+      "balanceCents": 78000,
+      "paymentCents": 13000,
+      "apr": 0,
+      "priority": 3,
+      "color": "green",
+      "term": "short",
+      "trackedSince": "2026-01-01",
+      "nextPaymentDate": "2026-11-28"
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "startingCents": 120000,
+      "balanceCents": 0,
+      "paymentCents": 0,
+      "apr": 0,
+      "priority": 4,
+      "color": "teal",
+      "term": "short",
+      "trackedSince": "2025-11-01",
+      "nextPaymentDate": null
+    }
+  ],
+  "funds": [
+    {
+      "id": "emergency",
+      "name": "Emergency fund",
+      "balanceCents": 780000,
+      "targetCents": 1200000,
+      "color": "purple",
+      "icon": "shield",
+      "contributionPercent": 60
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "balanceCents": 235000,
+      "targetCents": 400000,
+      "color": "blue",
+      "icon": "plane",
+      "contributionPercent": 30
+    },
+    {
+      "id": "home-projects",
+      "name": "Home projects",
+      "balanceCents": 180000,
+      "targetCents": null,
+      "color": "orange",
+      "icon": "house",
+      "contributionPercent": 10
+    }
+  ],
+  "spendingHistory": [
+    {
+      "month": "2026-08",
+      "categoryId": "groceries",
+      "spentCents": 84000
+    },
+    {
+      "month": "2026-09",
+      "categoryId": "groceries",
+      "spentCents": 91000
+    },
+    {
+      "month": "2026-10",
+      "categoryId": "groceries",
+      "spentCents": 87500
+    },
+    {
+      "month": "2026-08",
+      "categoryId": "dining",
+      "spentCents": 42000
+    },
+    {
+      "month": "2026-09",
+      "categoryId": "dining",
+      "spentCents": 46500
+    },
+    {
+      "month": "2026-10",
+      "categoryId": "dining",
+      "spentCents": 39000
+    },
+    {
+      "month": "2026-09",
+      "categoryId": "transport",
+      "spentCents": 23500
+    },
+    {
+      "month": "2026-10",
+      "categoryId": "transport",
+      "spentCents": 20500
+    },
+    {
+      "month": "2026-10",
+      "categoryId": "shopping",
+      "spentCents": 29000
+    },
+    {
+      "month": "2026-08",
+      "categoryId": "home",
+      "spentCents": 220000
+    },
+    {
+      "month": "2026-09",
+      "categoryId": "home",
+      "spentCents": 225000
+    },
+    {
+      "month": "2026-10",
+      "categoryId": "home",
+      "spentCents": 230000
+    }
+  ],
+  "unallocatedSavingsCents": 50000,
+  "receivedIncome": [
+    {
+      "id": "salary-1",
+      "name": "Alex · Salary",
+      "date": "2026-11-04",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "project-1",
+      "name": "Jamie · Design project",
+      "date": "2026-11-10",
+      "amountCents": 120000,
+      "incomeSourceId": "design"
+    }
+  ],
+  "incomeSources": [
+    {
+      "id": "salary",
+      "name": "Alex · Salary",
+      "frequency": "fortnightly",
+      "nextDate": "2026-11-18",
+      "amountCents": 320000,
+      "matchText": ""
+    },
+    {
+      "id": "design",
+      "name": "Jamie · Design project",
+      "frequency": "monthly",
+      "nextDate": "2026-11-27",
+      "amountCents": null,
+      "matchText": ""
+    }
+  ],
+  "incomeHistory": [
+    {
+      "id": "salary-08-1",
+      "name": "Alex · Salary",
+      "date": "2026-08-04",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "salary-08-2",
+      "name": "Alex · Salary",
+      "date": "2026-08-18",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "design-08",
+      "name": "Jamie · Design project",
+      "date": "2026-08-27",
+      "amountCents": 70000,
+      "incomeSourceId": "design"
+    },
+    {
+      "id": "northstar-08",
+      "name": "Northstar Studio",
+      "date": "2026-08-20",
+      "amountCents": 60000
+    },
+    {
+      "id": "salary-09-1",
+      "name": "Alex · Salary",
+      "date": "2026-09-04",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "salary-09-2",
+      "name": "Alex · Salary",
+      "date": "2026-09-18",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "design-09",
+      "name": "Jamie · Design project",
+      "date": "2026-09-27",
+      "amountCents": 85000,
+      "incomeSourceId": "design"
+    },
+    {
+      "id": "northstar-09",
+      "name": "Northstar Studio",
+      "date": "2026-09-20",
+      "amountCents": 100000
+    },
+    {
+      "id": "salary-10-1",
+      "name": "Alex · Salary",
+      "date": "2026-10-04",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "salary-10-2",
+      "name": "Alex · Salary",
+      "date": "2026-10-18",
+      "amountCents": 320000,
+      "incomeSourceId": "salary"
+    },
+    {
+      "id": "design-10",
+      "name": "Jamie · Design project",
+      "date": "2026-10-27",
+      "amountCents": 100000,
+      "incomeSourceId": "design"
+    },
+    {
+      "id": "northstar-10",
+      "name": "Northstar Studio",
+      "date": "2026-10-20",
+      "amountCents": 80000
+    },
+    {
+      "id": "harbor-08",
+      "name": "Harbor Consulting",
+      "date": "2026-08-24",
+      "amountCents": 45000
+    },
+    {
+      "id": "harbor-09",
+      "name": "Harbor Consulting",
+      "date": "2026-09-24",
+      "amountCents": 70000
+    },
+    {
+      "id": "harbor-10",
+      "name": "Harbor Consulting",
+      "date": "2026-10-24",
+      "amountCents": 65000
+    }
+  ],
+  "debtPayments": [
+    {
+      "id": "everyday-oct",
+      "debtId": "everyday",
+      "debtName": "Everyday card",
+      "date": "2026-10-25",
+      "amountCents": 20000,
+      "balanceAfterCents": null
+    },
+    {
+      "id": "personal-oct",
+      "debtId": "personal",
+      "debtName": "Personal loan",
+      "date": "2026-10-02",
+      "amountCents": 32000,
+      "balanceAfterCents": null
+    },
+    {
+      "id": "bicycle-nov",
+      "debtId": "bicycle",
+      "debtName": "Bicycle",
+      "date": "2026-11-01",
+      "amountCents": 13000,
+      "balanceAfterCents": null
+    },
+    {
+      "id": "laptop-final",
+      "debtId": "laptop",
+      "debtName": "Laptop",
+      "date": "2026-11-03",
+      "amountCents": 10000,
+      "balanceAfterCents": 0
+    }
+  ],
+  "transactionHistory": [
+    {
+      "id": "sub-Apple Music-2026-08",
+      "name": "Apple Music",
+      "date": "2026-08-22",
+      "amountCents": 1099,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-Apple Music-2026-09",
+      "name": "Apple Music",
+      "date": "2026-09-22",
+      "amountCents": 1099,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-Apple Music-2026-10",
+      "name": "Apple Music",
+      "date": "2026-10-22",
+      "amountCents": 1099,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-iCloud+-2026-08",
+      "name": "iCloud+",
+      "date": "2026-08-27",
+      "amountCents": 299,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-iCloud+-2026-09",
+      "name": "iCloud+",
+      "date": "2026-09-27",
+      "amountCents": 299,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-iCloud+-2026-10",
+      "name": "iCloud+",
+      "date": "2026-10-27",
+      "amountCents": 299,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-Studio Fitness-2026-08",
+      "name": "Studio Fitness",
+      "date": "2026-08-20",
+      "amountCents": 3999,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-Studio Fitness-2026-09",
+      "name": "Studio Fitness",
+      "date": "2026-09-20",
+      "amountCents": 3999,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-Studio Fitness-2026-10",
+      "name": "Studio Fitness",
+      "date": "2026-10-20",
+      "amountCents": 3999,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-passwords-2024",
+      "name": "1Password",
+      "date": "2024-12-02",
+      "amountCents": 5999,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    },
+    {
+      "id": "sub-passwords-2025",
+      "name": "1Password",
+      "date": "2025-12-02",
+      "amountCents": 5999,
+      "categoryId": "home",
+      "kind": "expense",
+      "status": "posted",
+      "member": "Alex Morgan",
+      "note": ""
+    }
+  ],
+  "bills": [
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "color": "blue",
+      "categoryId": "home",
+      "amountCents": 42000,
+      "nextDate": "2026-11-17",
+      "frequency": "monthly",
+      "kind": "bill"
+    },
+    {
+      "id": "streaming",
+      "name": "Stream subscription",
+      "color": "purple",
+      "categoryId": "home",
+      "amountCents": 1800,
+      "nextDate": "2026-11-22",
+      "frequency": "monthly",
+      "kind": "bill"
+    }
+  ],
+  "pendingReview": [
+    {
+      "id": "review-coffee",
+      "name": "Corner Café",
+      "amountCents": 865,
+      "direction": "debit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "category",
+        "categoryId": "dining"
+      }
+    },
+    {
+      "id": "review-market",
+      "name": "Green Market",
+      "amountCents": 12648,
+      "direction": "debit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "category",
+        "categoryId": "groceries"
+      }
+    },
+    {
+      "id": "review-debt",
+      "name": "Everyday card payment",
+      "amountCents": 20000,
+      "direction": "debit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "debt",
+        "debtId": "everyday"
+      }
+    },
+    {
+      "id": "review-stream",
+      "name": "Stream subscription",
+      "amountCents": 1800,
+      "direction": "debit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "subscription",
+        "billId": "streaming"
+      }
+    },
+    {
+      "id": "review-savings",
+      "name": "Transfer to savings",
+      "amountCents": 25000,
+      "direction": "debit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "savings"
+      }
+    },
+    {
+      "id": "review-payroll",
+      "name": "ACME Payroll",
+      "amountCents": 320000,
+      "direction": "credit",
+      "date": "2026-11-16",
+      "account": "Everyday checking",
+      "accountKind": "spending",
+      "member": "Alex Morgan",
+      "bankStatus": "posted",
+      "suggestion": {
+        "kind": "income",
+        "incomeSourceId": "salary"
+      }
+    }
+  ]
+}
